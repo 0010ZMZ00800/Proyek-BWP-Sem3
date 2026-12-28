@@ -1,0 +1,18 @@
+/* Tambahan kecil di atas AdminLTE */
+.form-master { max-width: 640px; }
+.table td { vertical-align: middle; }
+
+/* Kartu status konsol di dashboard */
+.konsol { display: block; padding: 12px; border: 1px solid #ced4da; border-radius: 6px; color: #212529; }
+.konsol strong, .konsol span, .konsol small { display: block; }
+.konsol:hover { color: #212529; }
+.konsol-kosong { background: #e8f5ec; border-color: #28a745; }
+.konsol-dipakai { background: #e7f1ff; border-color: #007bff; }
+.konsol-habis { background: #fdecea; border-color: #dc3545; }
+.konsol-perbaikan { background: #f1f3f5; color: #6c757d; }
+
+/* Saat cetak laporan, sembunyikan menu */
+@media print {
+    .main-header, .main-sidebar { display: none !important; }
+    .content-wrapper { margin-left: 0 !important; }
+}
